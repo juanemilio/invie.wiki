@@ -12,3 +12,13 @@ de identificar nuevos eventos, estos son incluidos.
 Un aspecto importante sobre esta técnica es el aprendizaje del software por parte del
 ejecutor de pruebas: su uso, sus fortalezas y sus debilidades. 
 Si el probador tiene experiencia podrá analizar, razonar y tomar decisiones sobre la marcha.
+
+las aplicaciones móvil a probar son OmniNotes y Calendula
+
+Que vamos a probar:
+
+Información del sistema		
+¿Como se usa?		
+¿Cual es la finalidad?		
+Fortalezas		
+Debilidades		
