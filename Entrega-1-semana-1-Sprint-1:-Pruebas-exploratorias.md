@@ -20,5 +20,4 @@ Que vamos a probar:
 Información del sistema		
 ¿Como se usa?		
 ¿Cual es la finalidad?		
-Fortalezas		
-Debilidades		
+Fortalezas y Debilidades		
