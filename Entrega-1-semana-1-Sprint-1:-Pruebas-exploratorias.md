@@ -17,7 +17,7 @@ las aplicaciones móvil a probar son OmniNotes y Calendula
 
 Que vamos a probar:
 
-Información del sistema		
-¿Como se usa?		
-¿Cual es la finalidad?		
+Información del sistema,	
+¿Como se usa?,		
+¿Cual es la finalidad?,	
 Fortalezas y Debilidades		
